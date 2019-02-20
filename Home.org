@@ -5,13 +5,13 @@
 
 I have built an external sensor so as to monitor temperature, air humidity, soil humidity of my garden and the battery voltage. The requirements was:
 
-• waterproof
+• Waterproof
 
-• long battery life, the atmega328p run at 8mhz with minimal components and functions
+• Long battery life, the atmega328p run at 8mhz with minimal components and functions
 
-• under 10€
+• Under 10€
 
-• wireless (433Mhz) with good range (2 walls to cross and 10 meters)
+• Wireless (433Mhz) with good range (2 walls to cross and 10 meters)
 
 
 Here is the final view:
@@ -53,9 +53,13 @@ At total we are around 10€
 
 Every hour the sensor send the data to a 433Mhz gateway so as to be stored in OpenHAB, the details that are transmitted are:
 • Air temperature
+
 • Air humidity
+
 • Soil humidity
+
 • Voltage of the power supply
+
 
 The library used to send the data is RCSwitch
 The program to flash to the Arduino Nano is called Low power sensor
