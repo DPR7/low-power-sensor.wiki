@@ -66,4 +66,4 @@ The program to flash to the Arduino Nano is called Low power sensor
 
 ** Project page
 
-https://1technophile.blogspot.com/2016/08/low-cost-low-power-6ua-garden-433mhz.html
+[[https://1technophile.blogspot.com/2016/08/low-cost-low-power-6ua-garden-433mhz.html][Project page]]
