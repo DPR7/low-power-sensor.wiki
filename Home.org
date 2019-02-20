@@ -3,11 +3,11 @@
 *** * temperature, humidity ,hygrometer and 
 *** * voltage
 
-I have built an external sensor so as to monitor temperature, air humidity, soil humidity of my garden and the battery voltage. The requirements was:
+I have built an external sensor so as to monitor temperature, air humidity, soil humidity of my garden and the battery voltage. The requirements were :
 
 • Waterproof
 
-• Long battery life, the atmega328p run at 8mhz with minimal components and functions
+• Long battery life ( the atmega328p run at 8mhz with minimal components and functions )
 
 • Under 10€
 
