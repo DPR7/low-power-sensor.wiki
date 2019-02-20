@@ -52,7 +52,7 @@ At total we are around 10€
 
 ** Principle
 
-Every hour the sensor sends data to a 433Mhz gateway in order to be stored in OpenHAB, the details that are transmitted are:
+Every hour the sensor sends data to a 433Mhz gateway in order to be stored in OpenHAB. The details that are transmitted are:
 
 • Air temperature
 
