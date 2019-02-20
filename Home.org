@@ -30,6 +30,7 @@ We can of course imagine to use these values to control a water pump. Now let's 
 ** Bill of material
 
 The Node is based on atmega328p(3€),
+
 a 433 Mhz transmitter (1,5€) ,
 
 • DHT11 or a DHT22 temperature and humidity sensor
@@ -52,6 +53,7 @@ At total we are around 10€
 ** Principle
 
 Every hour the sensor send the data to a 433Mhz gateway so as to be stored in OpenHAB, the details that are transmitted are:
+
 • Air temperature
 
 • Air humidity
