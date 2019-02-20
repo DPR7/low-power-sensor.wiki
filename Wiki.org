@@ -1,7 +1,7 @@
-*** * Low cost, low power 6uA 
-*** * garden 433Mhz sensor with 
-*** * temperature, humidity ,hygrometer and 
-*** * voltage
+** Low cost, low power 6uA 
+** garden 433Mhz sensor with 
+** temperature, humidity ,hygrometer and 
+** voltage
 
 I have built an external sensor so as to monitor temperature, air humidity, soil humidity of my garden and the battery voltage. The requirements were :
 
