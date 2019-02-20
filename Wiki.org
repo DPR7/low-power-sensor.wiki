@@ -32,17 +32,17 @@ We can of course imagine to use these values to control a water pump. Now let's 
 The Node is based on atmega328p(3€),
 
 
-• 433 Mhz transmitter (1,5€) ,
+• 433 Mhz transmitter
 
-• DHT11 or a DHT22 temperature and humidity sensor
+• DHT11 or DHT22 temperature and humidity sensor
 
 • Soil moisture sensor
 
 • Electrical box
  
-• 433 mhz antenna
+• 433 Mhz antenna
 
-• DIP socket adaptor for the ATmega
+• DIP socket adaptor for the AT 328
 
 • Electronic prototype printed circuit board
 
