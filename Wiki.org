@@ -77,6 +77,8 @@ The program to flash to the Arduino Nano is called Low power sensor
 
 ** Contributions
 
+Florian - 1technophile
+
 Nick Gammon  : http://www.gammon.com.au/power
 
 Rocketscream : https://github.com/rocketscream/Low-Power
