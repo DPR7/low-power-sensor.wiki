@@ -15,9 +15,14 @@ I have built an external sensor so as to monitor temperature, air humidity, soil
 
 
 Here is the final view:
+
+
+
+
 [[https://1.bp.blogspot.com/--gunzRfEwdk/WGDjOMmx8rI/AAAAAAACFl0/xcxza4y9KP85nSiA3tGeC3FB_HkUYGfwACLcB/s320/20160625_185149.jpg]]
 
 And some reports from OpenHab displaying the sensor data:
+
 [[https://4.bp.blogspot.com/-HmwgP7PqbGw/V6bsTgKXnJI/AAAAAAACBqI/0DmpTwz3Pw4nWgAZASxb-2ZE-oUBnNT1ACLcB/s320/humidity_graph.png]]
 
 
