@@ -25,8 +25,33 @@ And some reports from OpenHab displaying the sensor data:
 
 [[https://4.bp.blogspot.com/-HmwgP7PqbGw/V6bsTgKXnJI/AAAAAAACBqI/0DmpTwz3Pw4nWgAZASxb-2ZE-oUBnNT1ACLcB/s320/humidity_graph.png]]
 
+We can of course imagine to use these values to control a water pump. Now let's see how to build this.
 
+** Bill of material
 
-Project page
+The Node is based on atmega328p(3€),
+a 433 Mhz transmitter (1,5€) ,
+• a DHT11 or a DHT22 temperature and humidity sensor
+• a soil moisture sensor
+• an electrical box 
+• a 433 mhz antenna
+• DIP socket adaptor for the ATmega
+• an electronic prototype printed circuit board
+• a recycled tube
+ 
+At total we are around 10€
+
+** Principle
+
+Every hour the sensor send the data to a 433Mhz gateway so as to be stored in OpenHAB, the details that are transmitted are:
+• Air temperature
+• Air humidity
+• Soil humidity
+• Voltage of the power supply
+
+The library used to send the data is RCSwitch
+The program to flash to the Arduino Nano is called Low power sensor
+
+** Project page
 
 https://1technophile.blogspot.com/2016/08/low-cost-low-power-6ua-garden-433mhz.html
