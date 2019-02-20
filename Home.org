@@ -5,16 +5,20 @@
 
 I have built an external sensor so as to monitor temperature, air humidity, soil humidity of my garden and the battery voltage. The requirements was:
 
-•waterproof
+• waterproof
 
-•long battery life, the atmega328p run at 8mhz with minimal components and functions
+• long battery life, the atmega328p run at 8mhz with minimal components and functions
 
-•under 10€
+• under 10€
 
-•wireless (433Mhz) with good range (2 walls to cross and 10 meters)
+• wireless (433Mhz) with good range (2 walls to cross and 10 meters)
 
 
 Here is the final view:
+[[https://1.bp.blogspot.com/--gunzRfEwdk/WGDjOMmx8rI/AAAAAAACFl0/xcxza4y9KP85nSiA3tGeC3FB_HkUYGfwACLcB/s320/20160625_185149.jpg]]
+
+And some reports from OpenHab displaying the sensor data:
+[[https://4.bp.blogspot.com/-HmwgP7PqbGw/V6bsTgKXnJI/AAAAAAACBqI/0DmpTwz3Pw4nWgAZASxb-2ZE-oUBnNT1ACLcB/s320/humidity_graph.png]]
 
 
 
