@@ -1,4 +1,18 @@
-Welcome to the low_power_sensor wiki!
+Low cost, low power 6uA 
+garden 433Mhz sensor with 
+temperature, humidity ,hygrometer and 
+voltage
+
+I have built an external sensor so as to monitor temperature, air humidity, soil humidity of my garden and the battery voltage. The requirements was:
+
+•waterproof
+•long battery life, the atmega328p run at 8mhz with minimal components and functions
+•under 10€
+•wireless (433Mhz) with good range (2 walls to cross and 10 meters)
+
+Here is the final view:
+
+
 
 Project page
 
