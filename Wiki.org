@@ -65,7 +65,7 @@ Every hour the sensor sends data to a 433Mhz gateway in order to be stored in Op
 
 The library used to send the data is RCSwitch.  [[https://github.com/sui77/rc-switch][Github]]
 
-The program to flash to the Arduino Nano is called Low power sensor
+The program to flash to the Arduino Nano is called Low_power_sensor
 
   The main principle of the architecture is to power ON the components on needs by using the digital pins of the ATmega328p as power supplies. The dht, the RF emitter and the moisture sensor are powered from pins directly. With this architecture they are consumming only when activated by the program and reducing by the way the power consumption of the whole system.
 
@@ -85,6 +85,5 @@ Rocketscream : https://github.com/rocketscream/Low-Power
 
 Tinkerit     : https://code.google.com/archive/p/tinkerit/wikis/SecretVoltmeter.wiki
 
-  
 
 
