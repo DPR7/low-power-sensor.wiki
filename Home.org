@@ -79,11 +79,11 @@ The program to flash to the Arduino Nano is called low_power_sensor
 
 Florian - 1technophile
 
-Nick Gammon  : http://www.gammon.com.au/power
+Nick Gammon  : [[http://www.gammon.com.au/power][http://www.gammon.com.au/power]]
 
-Rocketscream : https://github.com/rocketscream/Low-Power
+Rocketscream : [[https://github.com/rocketscream/Low-Power][https://github.com/rocketscream/Low-Power]]
 
-Tinkerit     : https://code.google.com/archive/p/tinkerit/wikis/SecretVoltmeter.wiki
+Tinkerit     : [[https://code.google.com/archive/p/tinkerit/wikis/SecretVoltmeter.wiki][https://code.google.com/archive/p/tinkerit/wikis/SecretVoltmeter.wiki]]
 
 
 
