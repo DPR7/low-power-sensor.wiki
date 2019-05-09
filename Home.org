@@ -85,9 +85,6 @@ Rocketscream : https://github.com/rocketscream/Low-Power
 
 Tinkerit     : https://code.google.com/archive/p/tinkerit/wikis/SecretVoltmeter.wiki
 
-Changes ;
-
-[[http://home.planet.nl/~loon0781/lpn1.jpg]]
 
 
 
