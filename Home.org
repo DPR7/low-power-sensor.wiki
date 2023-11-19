@@ -71,7 +71,7 @@ The program to flash to the Arduino Nano is called low_power_sensor
 
   The current consumption of the system in sleep mode with 3 AA batteries giving 5V is around 6uA (yes 0,006mA), when retrieving and sending data we reach at maximum 20mA . If we consider that the system is going to wake up every hour 3 seconds so as to measure and send data. The theoretical life of this sensor with AA Alkaline battery (2000mAh) is around 10 years !! For this duration i'm not taking into account the discharge rate of this type of battery that can be significant compared to the consumption of the sensor. If we take into account the self discharge of typical alkaline battery (3% per year) the duration of our system go down to 7-8 years. Remaining quite interesting for my use.
 
-[[http://home.planet.nl/~loon0781/extra/lps3.jpg]]
+[[http://test.aquapoeder.nl/lps3.jpg]]
 
 ** Project page
 
